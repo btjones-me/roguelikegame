@@ -1,4 +1,16 @@
-## Rogue-like Game Individual Project - Project Log  
+# University Project Archive
+
+This repository is an archival copy of university-era coursework and tutorial
+projects. It is preserved for historical context rather than presented as
+current, maintained, production-quality software.
+
+The root project was a Level 3 individual project exploring procedural
+generation techniques for a roguelike game. The `RougelikeTut/` directory
+contains a separate Java tutorial project that has been folded into this
+archive.
+
+## Rogue-like Game Individual Project - Project Log
+
 Repository for roguelike game level 3 individual project.
 
 ### Week Beginning 29/02/16
@@ -306,5 +318,4 @@ Repository for roguelike game level 3 individual project.
 * Look at GitHub or similar
 * Look into use of Latex for report writing
 * Draft Project Plan
-
 
